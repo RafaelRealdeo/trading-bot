@@ -1,0 +1,25 @@
+# Trading Bot — dépendances Python
+# Installer : pip install -r requirements.txt
+
+# Serveur API
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+
+# WebSocket (bot → serveur)
+websocket-client>=1.7.0
+
+# Données & analyse
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.2          # export Excel (.xlsx)
+
+# Machine Learning
+scikit-learn>=1.4.0
+
+# Visualisation
+matplotlib>=3.8.0
+
+# Scraping (données de marché)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0               # parser HTML rapide pour BeautifulSoup
